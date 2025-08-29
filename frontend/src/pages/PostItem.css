@@ -1,0 +1,21 @@
+.post-item-page {
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 0;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (max-width: 768px) {
+  .post-item-page {
+    padding: 1rem 0;
+  }
+  
+  .page-container {
+    padding: 0 0.5rem;
+  }
+}
