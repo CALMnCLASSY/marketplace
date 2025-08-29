@@ -1,0 +1,25 @@
+{
+  "name": "marketplace-platform",
+  "version": "1.0.0",
+  "description": "Lightweight marketplace platform with React frontend and Node.js backend",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "cd backend && npm start",
+    "build": "cd backend && npm install",
+    "dev": "cd backend && npm run dev",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": ["marketplace", "paystack", "react", "node.js", "express"],
+  "author": "CALMnCLASSY",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CALMnCLASSY/marketplace.git"
+  }
+}
